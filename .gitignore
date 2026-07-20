@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+myvnv/
+~
+# Flask / local config
+instance/
+*.sqlite3
+*.db
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Uploads and generated content
+uploads/
+media/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Migration cache
+migrations/__pycache__/
