@@ -59,6 +59,8 @@ def employee_list():
 
     search = request.args.get("search", "", type=str).strip()
     department = request.args.get("department", "", type=str).strip()
+    min_salary = request.args.get("min_salary", type=float)
+    max_salary = request.args.get("max_salary", type=float)
     sort_by = request.args.get("sort", "id", type=str)
 
     query = Employee.query
@@ -75,6 +77,12 @@ def employee_list():
 
     if department:
         query = query.filter(Employee.department == department)
+
+    if min_salary is not None:
+        query = query.filter(Employee.salary >= min_salary)
+
+    if max_salary is not None:
+        query = query.filter(Employee.salary <= max_salary)
 
     if sort_by == "name":
         query = query.order_by(Employee.name.asc())
@@ -110,6 +118,8 @@ def employee_list():
         total_records=total_records,
         search=search,
         department_filter=department,
+        min_salary=min_salary,
+        max_salary=max_salary,
         sort_by=sort_by,
         departments=departments,
     )
