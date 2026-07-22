@@ -1,39 +1,47 @@
 {% extends "base.html" %} {% block content %}
 
-<div class="card">
-  <div class="card-header">
-    <h3>Update Employee</h3>
-  </div>
+<div class="row justify-content-center">
+  <div class="col-12 col-lg-8 col-xl-7">
+    <div class="card shadow-sm border-0">
+      <div class="card-header bg-white border-0 pt-4 px-4 pb-0">
+        <h1 class="h3 mb-1">Update Employee</h1>
+        <p class="text-muted mb-0">Edit the employee record and save the changes.</p>
+      </div>
 
-  <div class="card-body">
-    <form action="/employee/employeeUpdate/{{employee.id}}" method="POST">
-        <div class="mb-3">
-            <label>Name : </label>
-            <input type="text" name="name" value="{{employee.name}}" class="form-control px-4" required>
-        </div>
+      <div class="card-body p-4">
+        <form action="/employee/employeeUpdate/{{employee.id}}" method="POST" class="row g-3">
+          <div class="col-12">
+            <label class="form-label fw-semibold">Name</label>
+            <input type="text" name="name" value="{{employee.name}}" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Email : </label>
-            <input type="email" name="email" value="{{employee.email}}" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Email</label>
+            <input type="email" name="email" value="{{employee.email}}" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Password : </label>
-            <input type="text" name="password" value="{{employee.password}}" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Password</label>
+            <input type="text" name="password" value="{{employee.password}}" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Salary : </label>
-            <input type="text" name="salary" value="{{employee.salary}}" class="form-control px-4" required>
-        </div>
-        <div class="mb-3">
-            <label>Department : </label>
-            <input type="text" name="department" value="{{employee.department}}" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Salary</label>
+            <input type="number" step="0.01" name="salary" value="{{employee.salary}}" class="form-control form-control-lg" required>
+          </div>
 
-        <button class="btn btn-warning"> Update </button>
-        <button class="btn btn-primary"> Reset </button>
-    </form>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Department</label>
+            <input type="text" name="department" value="{{employee.department}}" class="form-control form-control-lg" required>
+          </div>
+
+          <div class="col-12 d-flex flex-wrap gap-2 justify-content-end pt-2">
+            <button class="btn btn-warning px-4" type="submit">Update Employee</button>
+            <button class="btn btn-outline-secondary px-4" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
 </div>
 

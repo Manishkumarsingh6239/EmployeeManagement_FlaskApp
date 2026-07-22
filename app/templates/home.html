@@ -1,27 +1,42 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h2 class="mb-2 mx-4">Dashboard</h2>
-    <div class="row">
-        <div class="col-md-4">
-            <div class="card mx-3 my-3" style="width: 18rem;">
-                <div class="card-body">
-                    <h5 class="card-title ">Total Employees</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="/employee/list" class="btn btn-primary">Check</a>
+<div class="row g-4 align-items-stretch">
+    <div class="col-12">
+        <div class="p-4 p-lg-5 rounded-4 hero-surface text-white shadow-sm">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge text-bg-light text-primary mb-3">Employee Management System</span>
+                    <h1 class="display-6 fw-semibold mb-3">Manage employees with a cleaner, faster dashboard.</h1>
+                    <p class="lead mb-0 opacity-75">Track records, filter employees, and keep the UI simple enough for day-to-day use.</p>
                 </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card mx-3 my-3" style="width: 18rem;">
-                <div class="card-body">
-                    <h5 class="card-title ">Departments</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="/employee/list" class="btn btn-primary">Check</a>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="/employee/list" class="btn btn-light btn-lg px-4 me-2">Open Employees</a>
+                    <a href="/employee/register" class="btn btn-outline-light btn-lg px-4">Add Employee</a>
                 </div>
             </div>
         </div>
     </div>
+
+    <div class="col-12 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body p-4">
+                <h2 class="h5">Employees</h2>
+                <p class="text-muted">Review, search, filter, and manage employee records in a responsive table.</p>
+                <a href="/employee/list" class="btn btn-primary">Check Employees</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body p-4">
+                <h2 class="h5">Departments</h2>
+                <p class="text-muted">Organize team information and extend the dashboard with more departmental views.</p>
+                <a href="/department" class="btn btn-outline-primary">Open Department View</a>
+            </div>
+        </div>
+    </div>
+</div>
 
 {% endblock %}

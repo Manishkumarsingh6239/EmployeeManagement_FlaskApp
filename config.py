@@ -3,7 +3,7 @@
 
 class Config:
 
-    SECRECT_KEY = "sha256"
+    SECRET_KEY = "sha256"
 
     SQLALCHEMY_DATABASE_URI = "mysql+pymysql://root:M%40nish6239@localhost:3306/employee_db"
     SQLALCHEMY_TRACK_MODIFICATION = False

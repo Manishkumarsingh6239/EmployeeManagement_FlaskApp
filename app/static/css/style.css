@@ -1,13 +1,42 @@
-body{
-    background: wheat;
+body {
+    background:
+        radial-gradient(circle at top left, rgba(13, 110, 253, 0.12), transparent 32%),
+        radial-gradient(circle at top right, rgba(32, 201, 151, 0.1), transparent 28%),
+        #f5f7fb;
+    min-height: 100vh;
 }
 
-h1{
-    color: rgb(65, 65, 219);
+.navbar {
+    backdrop-filter: blur(10px);
 }
 
-table{
-    background-color: aliceblue;
-    border-width: 5px;
-    border-color: black;
+.hero-surface {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 55%, #1d3557 100%);
+}
+
+.empty-state {
+    max-width: 32rem;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.form-control,
+.form-select,
+.btn {
+    border-radius: 0.85rem;
+}
+
+.pagination .page-link {
+    border-radius: 0.7rem;
+    margin: 0 0.15rem;
+}
+
+footer {
+    margin-top: 2rem;
 }

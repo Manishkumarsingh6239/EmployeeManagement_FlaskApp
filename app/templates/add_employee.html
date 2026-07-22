@@ -1,39 +1,47 @@
 {% extends "base.html" %} {% block content %}
 
-<div class="card">
-  <div class="card-header">
-    <h3>Add Employee</h3>
-  </div>
+<div class="row justify-content-center">
+  <div class="col-12 col-lg-8 col-xl-7">
+    <div class="card shadow-sm border-0">
+      <div class="card-header bg-white border-0 pt-4 px-4 pb-0">
+        <h1 class="h3 mb-1">Add Employee</h1>
+        <p class="text-muted mb-0">Create a new employee profile with contact and salary details.</p>
+      </div>
 
-  <div class="card-body">
-    <form action="/employee/add" method="POST">
-        <div class="mb-3">
-            <label>Name : </label>
-            <input type="text" name="name" class="form-control px-4" required>
-        </div>
+      <div class="card-body p-4">
+        <form action="/employee/add" method="POST" class="row g-3">
+          <div class="col-12">
+            <label class="form-label fw-semibold">Name</label>
+            <input type="text" name="name" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Email : </label>
-            <input type="email" name="email" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Email</label>
+            <input type="email" name="email" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Password : </label>
-            <input type="text" name="password" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Password</label>
+            <input type="text" name="password" class="form-control form-control-lg" required>
+          </div>
 
-        <div class="mb-3">
-            <label>Salary : </label>
-            <input type="text" name="salary" class="form-control px-4" required>
-        </div>
-        <div class="mb-3">
-            <label>Department : </label>
-            <input type="text" name="department" class="form-control px-4" required>
-        </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Salary</label>
+            <input type="number" step="0.01" name="salary" class="form-control form-control-lg" required>
+          </div>
 
-        <button class="btn btn-success"> Submit </button>
-        <button class="btn btn-primary"> Reset </button>
-    </form>
+          <div class="col-12 col-md-6">
+            <label class="form-label fw-semibold">Department</label>
+            <input type="text" name="department" class="form-control form-control-lg" required>
+          </div>
+
+          <div class="col-12 d-flex flex-wrap gap-2 justify-content-end pt-2">
+            <button class="btn btn-primary px-4" type="submit">Save Employee</button>
+            <button class="btn btn-outline-secondary px-4" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
 </div>
 
